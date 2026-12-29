@@ -4,6 +4,18 @@ BLOB has crashed on a planet with a core that is about to burst. Find the missin
 
 This is an enhancer for the ZX Spectrum Next, made with [SPO/OGE](https://github.com/StalePixels/SPOOGE): a new engine that plays your own copy of the Spectrum game of 1985, with 256-colour rooms, hardware sprites and landscapes behind the caves. The rules, the rooms, the texts and the sounds are those of the original, and they come from your file when the game starts. Nothing of the original is in this program.
 
+<img src="docs/screenshots/pad.png" width="256" height="192" alt="BLOB flies past a lift on a hover pad and shoots"> <img src="docs/screenshots/altar.png" width="256" height="192" alt="BLOB on an altar with a green idol"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The menu with the choice of controls">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Starquake Enhancer](https://spun.nextbestnetwork.com/catalogue/ypyxzc). On a Next with SPUN:
+
+```
+.spun get ypyxzc
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ypyxzc/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/starquake](https://www.stalepixels.com/dev/spooge/starquake/).
+
 ## What you need
 
 - A ZX Spectrum Next, or an emulator that starts NextZXOS from an SD card.
